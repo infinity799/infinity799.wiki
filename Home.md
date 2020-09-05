@@ -1,0 +1,2 @@
+Welcome to the infinity799 wiki!
+blahhhhhhhhhhhhhhhhhhhhhhhhhhhhh
